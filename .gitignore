@@ -1,0 +1,5 @@
+# Generated Gradle & build caches only
+.gradle/
+.kotlin/
+build/
+app/build/
